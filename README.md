@@ -3,6 +3,27 @@
 공부하면서 만난 좋은 자료들을 분야별로 모아두는 곳입니다.
 처음 보는 사람도 "이게 뭐고, 누구에게 맞는지" 알 수 있도록 링크마다 설명을 달아 둡니다.
 
+## 어디서 시작할까? (추천 읽기 순서)
+
+목적에 맞는 길 하나를 골라 위에서부터 따라가 보세요. 각 단계는 짧은 것 위주라 하루 한두 개씩 진행할 수 있습니다.
+
+### 길 A. 여러 분야의 핵심을 엮고 싶다면: [다학문 격자](#다학문-격자-찰리-멍거)
+
+1. **[멍거 강연 "A Lesson on Elementary, Worldly Wisdom"](https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/)**: 왜 여러 분야를 알아야 하는지, 전체 지도를 먼저 봅니다.
+2. **[The Evolution of Trust](https://ncase.me/trust/)**: 30분 동안 직접 플레이하면서 "다른 분야의 모형(게임이론)으로 세상을 본다"는 게 어떤 느낌인지 체험합니다.
+3. **[멍거 강연 "The Psychology of Human Misjudgment"](https://fs.blog/great-talks/psychology-human-misjudgment/)**: 내 판단이 어디서 틀리는지부터 압니다. 이후 모든 자료를 읽을 때 쓰는 렌즈가 됩니다.
+4. **[바스티아 "What Is Seen and What Is Not Seen"](https://oll.libertyfund.org/page/wswns)**: "그리고 그다음엔?"이라고 묻는 2차 효과 사고를 익힙니다.
+5. **[파인만의 챌린저호 보고서 부록 F](https://www.nasa.gov/history/rogersrep/v2appf.htm)**: 안전마진이 무너지는 과정을 실제 사고로 봅니다.
+6. **[메도즈 "Dancing with Systems"](https://donellameadows.org/archives/dancing-with-systems/)**: 앞의 모형들이 한 시스템 안에서 어떻게 얽히는지 봅니다.
+7. 여기까지 왔다면 [다학문 격자](#다학문-격자-찰리-멍거) 섹션에서 끌리는 분야의 🟡 자료로 들어갑니다.
+
+### 길 B. 증명과 형식 검증을 배우고 싶다면: [증명 보조기](#증명-보조기--형식-검증)
+
+1. **[Lean Game Server](https://adam.math.hhu.de/)의 Natural Number Game**: 설치 없이 브라우저에서 첫 증명을 해 봅니다.
+2. **[Lean 공식 사이트](https://lean-lang.org/)**: 설치하고 공식 입문 자료로 넘어갑니다.
+3. **[Software Foundations](https://softwarefoundations.cis.upenn.edu/) 1권**: 논리에서 타입 시스템까지 손으로 증명하며 나아갑니다(Rocq 사용).
+4. 함께 읽기: **[Napkin](https://web.evanchen.cc/napkin.html)**으로 증명할 "수학"의 큰 그림을 잡습니다.
+
 ## 난이도 표시
 
 각 분야 안에서는 **쉬운 것부터 어려운 순서**로 정렬합니다.
